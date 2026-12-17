@@ -1,0 +1,60 @@
+customer_id,invoice_count,total_revenue,avg_invoice,first_name,last_name,country
+5,18,144.54,8.03,František,Wichterlová,Czech Republic
+6,12,128.7,10.725,Helena,Holý,Czech Republic
+46,13,114.84,8.833846153846155,Hugh,O'Reilly,Ireland
+58,13,111.87,8.605384615384615,Manoj,Pareek,India
+1,13,108.9,8.376923076923077,Luís,Gonçalves,Brazil
+13,15,106.92,7.128,Fernanda,Ramos,Brazil
+34,13,102.96,7.92,João,Fernandes,Portugal
+42,11,99.99000000000001,9.090000000000002,Wyatt,Girard,France
+3,9,99.99,11.11,François,Tremblay,Canada
+17,12,98.01,8.1675,Jack,Smith,USA
+50,11,98.01,8.91,Enrique,Muñoz,Spain
+53,11,98.01,8.91,Phil,Hughes,United Kingdom
+57,13,97.02000000000001,7.463076923076924,Luis,Rojas,Chile
+20,12,95.04,7.920000000000001,Dan,Miller,USA
+37,10,94.05,9.405,Fynn,Zimmermann,Germany
+22,12,92.07,7.672499999999999,Heather,Leacock,USA
+21,11,91.08,8.28,Kathy,Chase,USA
+30,13,91.08,7.006153846153846,Edward,Francis,Canada
+26,12,86.13,7.177499999999999,Richard,Cunningham,USA
+36,11,85.14,7.74,Hannah,Schneider,Germany
+27,9,84.15,9.350000000000001,Patrick,Gray,USA
+2,11,82.17,7.47,Leonie,Köhler,Germany
+12,11,82.17,7.47,Roberto,Almeida,Brazil
+35,16,82.17,5.135625,Madalena,Sampaio,Portugal
+55,10,81.18,8.118,Mark,Taylor,Australia
+18,8,79.2,9.9,Michelle,Brooks,USA
+54,9,79.2,8.8,Steve,Murray,United Kingdom
+39,9,79.2,8.8,Camille,Bernard,France
+44,11,79.2,7.2,Terhi,Hämäläinen,Finland
+45,10,78.21000000000001,7.821000000000001,Ladislav,Kovács,Hungary
+49,10,76.23,7.623,Stanisław,Wójcik,Poland
+25,10,76.23,7.623,Victor,Stevens,USA
+33,12,75.24000000000001,6.2700000000000005,Ellie,Sullivan,Canada
+51,10,75.24000000000001,7.524000000000001,Joakim,Johansson,Sweden
+16,8,74.25,9.28125,Frank,Harris,USA
+43,12,73.26,6.105,Isabelle,Mercier,France
+38,9,73.26,8.14,Niklas,Schröder,Germany
+4,9,72.27,8.03,Bjørn,Hansen,Norway
+40,9,72.27,8.03,Dominique,Lefebvre,France
+28,10,72.27,7.226999999999999,Julia,Barnett,USA
+24,8,71.28,8.91,Frank,Ralston,USA
+59,8,71.28,8.91,Rishabh,Mishra,India
+32,8,70.28999999999999,8.786249999999999,Aaron,Mitchell,Canada
+7,9,69.3,7.699999999999999,Astrid,Gruber,Austria
+11,10,69.3,6.93,Alexandre,Rocha,Brazil
+52,8,68.31,8.53875,Emma,Jones,United Kingdom
+15,9,66.33,7.37,Jennifer,Peterson,Canada
+23,10,66.33,6.633,John,Gordon,USA
+48,10,65.34,6.534000000000001,Johannes,Van der Berg,Netherlands
+41,9,64.35,7.1499999999999995,Marc,Dubois,France
+31,11,62.37,5.67,Martha,Silk,Canada
+8,7,60.39,8.627142857142857,Daan,Peeters,Belgium
+10,12,60.39,5.0325,Eduardo,Martins,Brazil
+19,9,54.45,6.050000000000001,Tim,Goyer,USA
+47,9,50.49,5.61,Lucas,Mancini,Italy
+29,4,40.59,10.1475,Robert,Brown,Canada
+56,5,39.6,7.92,Diego,Gutiérrez,Argentina
+9,10,37.620000000000005,3.7620000000000005,Kara,Nielsen,Denmark
+14,10,29.700000000000003,2.97,Mark,Philips,Canada

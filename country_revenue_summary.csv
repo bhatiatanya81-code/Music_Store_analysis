@@ -1,0 +1,615 @@
+invoice_id,customer_id,invoice_date,billing_address,billing_city,billing_state,billing_country,billing_postal_code,total,year,month,country
+1,18,2017-01-03,627 Broadway,New York,NY,USA,10012-2612,15.84,2017,1,USA
+2,30,2017-01-03,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,9.9,2017,1,Canada
+3,40,2017-01-05,"8, Rue Hanovre",Paris,,France,75002,1.98,2017,1,France
+4,18,2017-01-06,627 Broadway,New York,NY,USA,10012-2612,7.92,2017,1,USA
+5,27,2017-01-07,1033 N Park Ave,Tucson,AZ,USA,85719,16.83,2017,1,USA
+6,31,2017-01-10,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,1.98,2017,1,Canada
+7,49,2017-01-12,Ordynacka 10,Warsaw,,Poland,00-358,10.89,2017,1,Poland
+8,59,2017-01-13,"3,Raj Bhavan Road",Bangalore,,India,560001,9.9,2017,1,India
+9,18,2017-01-18,627 Broadway,New York,NY,USA,10012-2612,8.91,2017,1,USA
+10,31,2017-01-18,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,1.98,2017,1,Canada
+11,38,2017-01-20,Barbarossastraße 19,Berlin,,Germany,10779,10.89,2017,1,Germany
+12,42,2017-01-21,"9, Place Louis Barthou",Bordeaux,,France,33000,3.96,2017,1,France
+13,35,2017-01-22,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,0.99,2017,1,Portugal
+14,25,2017-01-23,319 N. Frances Street,Madison,WI,USA,53703,0.99,2017,1,USA
+15,44,2017-01-25,Porthaninkatu 9,Helsinki,,Finland,00530,3.96,2017,1,Finland
+16,1,2017-01-26,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,8.91,2017,1,Brazil
+17,20,2017-01-28,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,10.89,2017,1,USA
+18,24,2017-02-02,162 E Superior Street,Chicago,IL,USA,60611,4.95,2017,2,USA
+19,10,2017-02-06,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,6.93,2017,2,Brazil
+20,43,2017-02-06,"68, Rue Jouvence",Dijon,,France,21000,9.9,2017,2,France
+21,9,2017-02-07,Sønder Boulevard 51,Copenhagen,,Denmark,1720,8.91,2017,2,Denmark
+22,35,2017-02-08,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,1.98,2017,2,Portugal
+23,53,2017-02-09,113 Lupus St,London,,United Kingdom,SW1V 3EN,9.9,2017,2,United Kingdom
+24,4,2017-02-10,Ullevålsveien 14,Oslo,,Norway,0171,11.88,2017,2,Norway
+25,39,2017-02-11,"4, Rue Milton",Paris,,France,75009,7.92,2017,2,France
+26,55,2017-02-15,421 Bourke Street,Sidney,NSW,Australia,2010,1.98,2017,2,Australia
+27,35,2017-02-15,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,7.92,2017,2,Portugal
+28,12,2017-02-17,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,2.97,2017,2,Brazil
+29,45,2017-02-17,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,5.94,2017,2,Hungary
+30,46,2017-02-18,3 Chatham Street,Dublin,Dublin,Ireland,,10.89,2017,2,Ireland
+31,3,2017-02-21,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,19.8,2017,2,Canada
+32,30,2017-02-21,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,12.87,2017,2,Canada
+33,58,2017-02-21,"12,Community Centre",Delhi,,India,110017,3.96,2017,2,India
+34,33,2017-02-23,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,0.99,2017,2,Canada
+35,34,2017-02-25,Rua da Assunção 53,Lisbon,,Portugal,,4.95,2017,2,Portugal
+36,51,2017-02-27,Celsiusg. 9,Stockholm,,Sweden,11230,6.93,2017,2,Sweden
+37,59,2017-03-05,"3,Raj Bhavan Road",Bangalore,,India,560001,9.9,2017,3,India
+38,49,2017-03-05,Ordynacka 10,Warsaw,,Poland,00-358,6.93,2017,3,Poland
+39,39,2017-03-12,"4, Rue Milton",Paris,,France,75009,7.92,2017,3,France
+40,37,2017-03-13,Berger Straße 10,Frankfurt,,Germany,60316,9.9,2017,3,Germany
+41,50,2017-03-17,C/ San Bernardo 85,Madrid,,Spain,28015,7.92,2017,3,Spain
+42,19,2017-03-18,1 Infinite Loop,Cupertino,CA,USA,95014,8.91,2017,3,USA
+43,22,2017-03-19,120 S Orange Ave,Orlando,FL,USA,32801,6.93,2017,3,USA
+44,21,2017-03-20,801 W 4th Street,Reno,NV,USA,89503,11.88,2017,3,USA
+45,36,2017-03-24,Tauentzienstraße 8,Berlin,,Germany,10789,7.92,2017,3,Germany
+46,4,2017-03-24,Ullevålsveien 14,Oslo,,Norway,0171,10.89,2017,3,Norway
+47,57,2017-03-25,"Calle Lira, 198",Santiago,,Chile,,5.94,2017,3,Chile
+48,44,2017-03-28,Porthaninkatu 9,Helsinki,,Finland,00530,3.96,2017,3,Finland
+49,10,2017-03-30,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,4.95,2017,3,Brazil
+50,18,2017-04-02,627 Broadway,New York,NY,USA,10012-2612,6.93,2017,4,USA
+51,19,2017-04-03,1 Infinite Loop,Cupertino,CA,USA,95014,7.92,2017,4,USA
+52,19,2017-04-11,1 Infinite Loop,Cupertino,CA,USA,95014,11.88,2017,4,USA
+53,43,2017-04-12,"68, Rue Jouvence",Dijon,,France,21000,2.97,2017,4,France
+54,26,2017-04-13,2211 W Berry Street,Fort Worth,TX,USA,76110,17.82,2017,4,USA
+55,33,2017-04-16,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,9.9,2017,4,Canada
+56,34,2017-04-22,Rua da Assunção 53,Lisbon,,Portugal,,16.83,2017,4,Portugal
+57,19,2017-04-22,1 Infinite Loop,Cupertino,CA,USA,95014,0.99,2017,4,USA
+58,9,2017-04-23,Sønder Boulevard 51,Copenhagen,,Denmark,1720,5.94,2017,4,Denmark
+59,38,2017-04-24,Barbarossastraße 19,Berlin,,Germany,10779,10.89,2017,4,Germany
+60,15,2017-04-24,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,7.92,2017,4,Canada
+61,59,2017-04-24,"3,Raj Bhavan Road",Bangalore,,India,560001,11.88,2017,4,India
+62,9,2017-04-25,Sønder Boulevard 51,Copenhagen,,Denmark,1720,2.97,2017,4,Denmark
+63,31,2017-04-25,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,5.94,2017,4,Canada
+64,52,2017-04-25,202 Hoxton Street,London,,United Kingdom,N1 5LH,12.87,2017,4,United Kingdom
+65,47,2017-04-26,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,1.98,2017,4,Italy
+66,16,2017-04-29,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,6.93,2017,4,USA
+67,39,2017-05-01,"4, Rue Milton",Paris,,France,75009,10.89,2017,5,France
+68,57,2017-05-01,"Calle Lira, 198",Santiago,,Chile,,10.89,2017,5,Chile
+69,2,2017-05-09,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,13.86,2017,5,Germany
+70,31,2017-05-13,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,0.99,2017,5,Canada
+71,3,2017-05-17,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,16.83,2017,5,Canada
+72,47,2017-05-18,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,2.97,2017,5,Italy
+73,13,2017-05-18,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,14.85,2017,5,Brazil
+74,26,2017-05-18,2211 W Berry Street,Fort Worth,TX,USA,76110,1.98,2017,5,USA
+75,16,2017-05-24,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,3.96,2017,5,USA
+76,40,2017-05-26,"8, Rue Hanovre",Paris,,France,75002,12.87,2017,5,France
+77,1,2017-05-28,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,5.94,2017,5,Brazil
+78,5,2017-05-29,Klanova 9/506,Prague,,Czech Republic,14700,8.91,2017,5,Czech Republic
+79,36,2017-06-08,Tauentzienstraße 8,Berlin,,Germany,10789,13.86,2017,6,Germany
+80,13,2017-06-08,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,0.99,2017,6,Brazil
+81,4,2017-06-12,Ullevålsveien 14,Oslo,,Norway,0171,5.94,2017,6,Norway
+82,58,2017-06-13,"12,Community Centre",Delhi,,India,110017,6.93,2017,6,India
+83,22,2017-06-15,120 S Orange Ave,Orlando,FL,USA,32801,3.96,2017,6,USA
+84,48,2017-06-15,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,11.88,2017,6,Netherlands
+85,33,2017-06-17,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,4.95,2017,6,Canada
+86,46,2017-06-18,3 Chatham Street,Dublin,Dublin,Ireland,,0.99,2017,6,Ireland
+87,30,2017-06-20,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,7.92,2017,6,Canada
+88,31,2017-06-21,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,4.95,2017,6,Canada
+89,21,2017-06-23,801 W 4th Street,Reno,NV,USA,89503,1.98,2017,6,USA
+90,55,2017-06-28,421 Bourke Street,Sidney,NSW,Australia,2010,10.89,2017,6,Australia
+91,36,2017-07-01,Tauentzienstraße 8,Berlin,,Germany,10789,10.89,2017,7,Germany
+92,32,2017-07-02,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,19.8,2017,7,Canada
+93,42,2017-07-05,"9, Place Louis Barthou",Bordeaux,,France,33000,9.9,2017,7,France
+94,51,2017-07-08,Celsiusg. 9,Stockholm,,Sweden,11230,7.92,2017,7,Sweden
+95,45,2017-07-10,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,10.89,2017,7,Hungary
+96,53,2017-07-17,113 Lupus St,London,,United Kingdom,SW1V 3EN,5.94,2017,7,United Kingdom
+97,8,2017-07-22,Grétrystraat 63,Brussels,,Belgium,1000,5.94,2017,7,Belgium
+98,17,2017-07-23,1 Microsoft Way,Redmond,WA,USA,98052-8300,9.9,2017,7,USA
+99,55,2017-07-28,421 Bourke Street,Sidney,NSW,Australia,2010,17.82,2017,7,Australia
+100,58,2017-07-31,"12,Community Centre",Delhi,,India,110017,5.94,2017,7,India
+101,20,2017-07-31,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,3.96,2017,7,USA
+102,8,2017-08-02,Grétrystraat 63,Brussels,,Belgium,1000,9.9,2017,8,Belgium
+103,39,2017-08-03,"4, Rue Milton",Paris,,France,75009,5.94,2017,8,France
+104,4,2017-08-06,Ullevålsveien 14,Oslo,,Norway,0171,1.98,2017,8,Norway
+105,31,2017-08-12,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,7.92,2017,8,Canada
+106,54,2017-08-19,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,7.92,2017,8,United Kingdom
+107,32,2017-08-21,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,10.89,2017,8,Canada
+108,30,2017-08-27,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,4.95,2017,8,Canada
+109,22,2017-08-29,120 S Orange Ave,Orlando,FL,USA,32801,10.89,2017,8,USA
+110,15,2017-08-29,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,5.94,2017,8,Canada
+111,13,2017-08-30,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,4.95,2017,8,Brazil
+112,6,2017-08-31,Rilská 3174/6,Prague,,Czech Republic,14300,16.83,2017,8,Czech Republic
+113,13,2017-09-01,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,9.9,2017,9,Brazil
+114,12,2017-09-05,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,16.83,2017,9,Brazil
+115,50,2017-09-08,C/ San Bernardo 85,Madrid,,Spain,28015,8.91,2017,9,Spain
+116,6,2017-09-08,Rilská 3174/6,Prague,,Czech Republic,14300,10.89,2017,9,Czech Republic
+117,44,2017-09-10,Porthaninkatu 9,Helsinki,,Finland,00530,10.89,2017,9,Finland
+118,28,2017-09-10,302 S 700 E,Salt Lake City,UT,USA,84102,0.99,2017,9,USA
+119,5,2017-09-12,Klanova 9/506,Prague,,Czech Republic,14700,1.98,2017,9,Czech Republic
+120,29,2017-09-19,796 Dundas Street West,Toronto,ON,Canada,M6J 1V1,5.94,2017,9,Canada
+121,59,2017-09-20,"3,Raj Bhavan Road",Bangalore,,India,560001,8.91,2017,9,India
+122,9,2017-09-21,Sønder Boulevard 51,Copenhagen,,Denmark,1720,4.95,2017,9,Denmark
+123,7,2017-09-23,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,11.88,2017,9,Austria
+124,8,2017-09-25,Grétrystraat 63,Brussels,,Belgium,1000,5.94,2017,9,Belgium
+125,3,2017-09-29,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,9.9,2017,9,Canada
+126,32,2017-10-07,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,3.96,2017,10,Canada
+127,35,2017-10-08,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,10.89,2017,10,Portugal
+128,17,2017-10-12,1 Microsoft Way,Redmond,WA,USA,98052-8300,6.93,2017,10,USA
+129,17,2017-10-16,1 Microsoft Way,Redmond,WA,USA,98052-8300,10.89,2017,10,USA
+130,13,2017-10-19,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,3.96,2017,10,Brazil
+131,2,2017-10-21,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,2.97,2017,10,Germany
+132,14,2017-10-22,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,1.98,2017,10,Canada
+133,35,2017-10-22,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,9.9,2017,10,Portugal
+134,2,2017-10-23,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,7.92,2017,10,Germany
+135,11,2017-10-25,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,2.97,2017,10,Brazil
+136,33,2017-10-29,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,3.96,2017,10,Canada
+137,34,2017-10-29,Rua da Assunção 53,Lisbon,,Portugal,,1.98,2017,10,Portugal
+138,33,2017-10-30,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,10.89,2017,10,Canada
+139,23,2017-11-03,69 Salem Street,Boston,MA,USA,2113,4.95,2017,11,USA
+140,58,2017-11-06,"12,Community Centre",Delhi,,India,110017,7.92,2017,11,India
+141,45,2017-11-07,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,17.82,2017,11,Hungary
+142,15,2017-11-10,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,14.85,2017,11,Canada
+143,25,2017-11-10,319 N. Frances Street,Madison,WI,USA,53703,4.95,2017,11,USA
+144,33,2017-11-18,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,2.97,2017,11,Canada
+145,28,2017-11-22,302 S 700 E,Salt Lake City,UT,USA,84102,4.95,2017,11,USA
+146,58,2017-11-22,"12,Community Centre",Delhi,,India,110017,12.87,2017,11,India
+147,19,2017-11-28,1 Infinite Loop,Cupertino,CA,USA,95014,4.95,2017,11,USA
+148,42,2017-11-30,"9, Place Louis Barthou",Bordeaux,,France,33000,8.91,2017,11,France
+149,1,2017-11-30,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,8.91,2017,11,Brazil
+150,22,2017-12-01,120 S Orange Ave,Orlando,FL,USA,32801,2.97,2017,12,USA
+151,35,2017-12-06,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,2.97,2017,12,Portugal
+152,12,2017-12-12,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,5.94,2017,12,Brazil
+153,1,2017-12-14,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,13.86,2017,12,Brazil
+154,39,2017-12-17,"4, Rue Milton",Paris,,France,75009,2.97,2017,12,France
+155,59,2018-01-02,"3,Raj Bhavan Road",Bangalore,,India,560001,8.91,2018,1,India
+156,10,2018-01-03,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,10.89,2018,1,Brazil
+157,57,2018-01-04,"Calle Lira, 198",Santiago,,Chile,,0.99,2018,1,Chile
+158,57,2018-01-07,"Calle Lira, 198",Santiago,,Chile,,5.94,2018,1,Chile
+159,20,2018-01-08,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,5.94,2018,1,USA
+160,41,2018-01-09,"11, Place Bellecour",Lyon,,France,69002,8.91,2018,1,France
+161,24,2018-01-13,162 E Superior Street,Chicago,IL,USA,60611,7.92,2018,1,USA
+162,2,2018-01-15,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,8.91,2018,1,Germany
+163,6,2018-01-16,Rilská 3174/6,Prague,,Czech Republic,14300,8.91,2018,1,Czech Republic
+164,49,2018-01-20,Ordynacka 10,Warsaw,,Poland,00-358,3.96,2018,1,Poland
+165,41,2018-01-21,"11, Place Bellecour",Lyon,,France,69002,7.92,2018,1,France
+166,17,2018-01-21,1 Microsoft Way,Redmond,WA,USA,98052-8300,9.9,2018,1,USA
+167,21,2018-01-25,801 W 4th Street,Reno,NV,USA,89503,5.94,2018,1,USA
+168,47,2018-01-27,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,5.94,2018,1,Italy
+169,21,2018-01-28,801 W 4th Street,Reno,NV,USA,89503,8.91,2018,1,USA
+170,45,2018-01-28,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,9.9,2018,1,Hungary
+171,53,2018-01-30,113 Lupus St,London,,United Kingdom,SW1V 3EN,12.87,2018,1,United Kingdom
+172,33,2018-01-31,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,7.92,2018,1,Canada
+173,5,2018-01-31,Klanova 9/506,Prague,,Czech Republic,14700,10.89,2018,1,Czech Republic
+174,48,2018-01-31,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,6.93,2018,1,Netherlands
+175,39,2018-01-31,"4, Rue Milton",Paris,,France,75009,17.82,2018,1,France
+176,46,2018-01-31,3 Chatham Street,Dublin,Dublin,Ireland,,6.93,2018,1,Ireland
+177,47,2018-02-01,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,1.98,2018,2,Italy
+178,9,2018-02-02,Sønder Boulevard 51,Copenhagen,,Denmark,1720,2.97,2018,2,Denmark
+179,25,2018-02-03,319 N. Frances Street,Madison,WI,USA,53703,9.9,2018,2,USA
+180,46,2018-02-05,3 Chatham Street,Dublin,Dublin,Ireland,,9.9,2018,2,Ireland
+181,45,2018-02-06,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,6.93,2018,2,Hungary
+182,1,2018-02-07,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,5.94,2018,2,Brazil
+183,42,2018-02-09,"9, Place Louis Barthou",Bordeaux,,France,33000,23.76,2018,2,France
+184,1,2018-02-09,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,0.99,2018,2,Brazil
+185,21,2018-02-10,801 W 4th Street,Reno,NV,USA,89503,8.91,2018,2,USA
+186,11,2018-02-10,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,2.97,2018,2,Brazil
+187,18,2018-02-18,627 Broadway,New York,NY,USA,10012-2612,6.93,2018,2,USA
+188,13,2018-02-20,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,10.89,2018,2,Brazil
+189,13,2018-02-21,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,3.96,2018,2,Brazil
+190,51,2018-02-21,Celsiusg. 9,Stockholm,,Sweden,11230,4.95,2018,2,Sweden
+191,51,2018-02-22,Celsiusg. 9,Stockholm,,Sweden,11230,3.96,2018,2,Sweden
+192,28,2018-02-25,302 S 700 E,Salt Lake City,UT,USA,84102,8.91,2018,2,USA
+193,41,2018-02-26,"11, Place Bellecour",Lyon,,France,69002,1.98,2018,2,France
+194,34,2018-02-27,Rua da Assunção 53,Lisbon,,Portugal,,0.99,2018,2,Portugal
+195,27,2018-03-02,1033 N Park Ave,Tucson,AZ,USA,85719,10.89,2018,3,USA
+196,37,2018-03-02,Berger Straße 10,Frankfurt,,Germany,60316,9.9,2018,3,Germany
+197,46,2018-03-05,3 Chatham Street,Dublin,Dublin,Ireland,,10.89,2018,3,Ireland
+198,13,2018-03-05,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,10.89,2018,3,Brazil
+199,20,2018-03-08,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,2.97,2018,3,USA
+200,24,2018-03-08,162 E Superior Street,Chicago,IL,USA,60611,7.92,2018,3,USA
+201,39,2018-03-11,"4, Rue Milton",Paris,,France,75009,11.88,2018,3,France
+202,25,2018-03-13,319 N. Frances Street,Madison,WI,USA,53703,1.98,2018,3,USA
+203,38,2018-03-16,Barbarossastraße 19,Berlin,,Germany,10779,9.9,2018,3,Germany
+204,20,2018-03-17,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,10.89,2018,3,USA
+205,4,2018-03-20,Ullevålsveien 14,Oslo,,Norway,0171,9.9,2018,3,Norway
+206,11,2018-03-21,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,4.95,2018,3,Brazil
+207,17,2018-03-21,1 Microsoft Way,Redmond,WA,USA,98052-8300,3.96,2018,3,USA
+208,4,2018-03-22,Ullevålsveien 14,Oslo,,Norway,0171,5.94,2018,3,Norway
+209,27,2018-03-25,1033 N Park Ave,Tucson,AZ,USA,85719,3.96,2018,3,USA
+210,2,2018-03-25,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,10.89,2018,3,Germany
+211,51,2018-03-26,Celsiusg. 9,Stockholm,,Sweden,11230,8.91,2018,3,Sweden
+212,45,2018-03-31,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,11.88,2018,3,Hungary
+213,53,2018-04-01,113 Lupus St,London,,United Kingdom,SW1V 3EN,10.89,2018,4,United Kingdom
+214,57,2018-04-03,"Calle Lira, 198",Santiago,,Chile,,4.95,2018,4,Chile
+215,26,2018-04-04,2211 W Berry Street,Fort Worth,TX,USA,76110,1.98,2018,4,USA
+216,49,2018-04-14,Ordynacka 10,Warsaw,,Poland,00-358,4.95,2018,4,Poland
+217,27,2018-04-17,1033 N Park Ave,Tucson,AZ,USA,85719,9.9,2018,4,USA
+218,56,2018-04-19,307 Macacha Güemes,Buenos Aires,,Argentina,1106,8.91,2018,4,Argentina
+219,20,2018-04-21,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,2.97,2018,4,USA
+220,59,2018-04-25,"3,Raj Bhavan Road",Bangalore,,India,560001,8.91,2018,4,India
+221,35,2018-04-25,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,7.92,2018,4,Portugal
+222,2,2018-04-29,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,1.98,2018,4,Germany
+223,1,2018-05-04,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,17.82,2018,5,Brazil
+224,34,2018-05-06,Rua da Assunção 53,Lisbon,,Portugal,,9.9,2018,5,Portugal
+225,7,2018-05-08,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,5.94,2018,5,Austria
+226,42,2018-05-12,"9, Place Louis Barthou",Bordeaux,,France,33000,10.89,2018,5,France
+227,52,2018-05-16,202 Hoxton Street,London,,United Kingdom,N1 5LH,9.9,2018,5,United Kingdom
+228,57,2018-05-16,"Calle Lira, 198",Santiago,,Chile,,3.96,2018,5,Chile
+229,15,2018-05-19,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,2.97,2018,5,Canada
+230,54,2018-05-21,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,7.92,2018,5,United Kingdom
+231,19,2018-05-27,1 Infinite Loop,Cupertino,CA,USA,95014,2.97,2018,5,USA
+232,57,2018-05-29,"Calle Lira, 198",Santiago,,Chile,,3.96,2018,5,Chile
+233,14,2018-06-01,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,5.94,2018,6,Canada
+234,36,2018-06-01,Tauentzienstraße 8,Berlin,,Germany,10789,0.99,2018,6,Germany
+235,5,2018-06-06,Klanova 9/506,Prague,,Czech Republic,14700,6.93,2018,6,Czech Republic
+236,35,2018-06-08,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,2.97,2018,6,Portugal
+237,52,2018-06-13,202 Hoxton Street,London,,United Kingdom,N1 5LH,15.84,2018,6,United Kingdom
+238,46,2018-06-14,3 Chatham Street,Dublin,Dublin,Ireland,,9.9,2018,6,Ireland
+239,38,2018-06-16,Barbarossastraße 19,Berlin,,Germany,10779,15.84,2018,6,Germany
+240,10,2018-06-17,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,2.97,2018,6,Brazil
+241,45,2018-06-18,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,1.98,2018,6,Hungary
+242,36,2018-06-18,Tauentzienstraße 8,Berlin,,Germany,10789,9.9,2018,6,Germany
+243,6,2018-06-23,Rilská 3174/6,Prague,,Czech Republic,14300,10.89,2018,6,Czech Republic
+244,53,2018-06-23,113 Lupus St,London,,United Kingdom,SW1V 3EN,4.95,2018,6,United Kingdom
+245,20,2018-06-30,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,2.97,2018,6,USA
+246,58,2018-07-12,"12,Community Centre",Delhi,,India,110017,8.91,2018,7,India
+247,27,2018-07-12,1033 N Park Ave,Tucson,AZ,USA,85719,10.89,2018,7,USA
+248,3,2018-07-13,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,6.93,2018,7,Canada
+249,12,2018-07-14,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,1.98,2018,7,Brazil
+250,23,2018-07-20,69 Salem Street,Boston,MA,USA,2113,10.89,2018,7,USA
+251,7,2018-07-20,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,6.93,2018,7,Austria
+252,44,2018-07-25,Porthaninkatu 9,Helsinki,,Finland,00530,7.92,2018,7,Finland
+253,8,2018-07-29,Grétrystraat 63,Brussels,,Belgium,1000,11.88,2018,7,Belgium
+254,57,2018-07-30,"Calle Lira, 198",Santiago,,Chile,,9.9,2018,7,Chile
+255,46,2018-07-31,3 Chatham Street,Dublin,Dublin,Ireland,,3.96,2018,7,Ireland
+256,13,2018-07-31,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,4.95,2018,7,Brazil
+257,16,2018-08-01,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,10.89,2018,8,USA
+258,48,2018-08-02,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,0.99,2018,8,Netherlands
+259,38,2018-08-03,Barbarossastraße 19,Berlin,,Germany,10779,6.93,2018,8,Germany
+260,10,2018-08-04,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,7.92,2018,8,Brazil
+261,49,2018-08-06,Ordynacka 10,Warsaw,,Poland,00-358,8.91,2018,8,Poland
+262,3,2018-08-09,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,7.92,2018,8,Canada
+263,36,2018-08-13,Tauentzienstraße 8,Berlin,,Germany,10789,4.95,2018,8,Germany
+264,38,2018-08-15,Barbarossastraße 19,Berlin,,Germany,10779,0.99,2018,8,Germany
+265,52,2018-08-18,202 Hoxton Street,London,,United Kingdom,N1 5LH,6.93,2018,8,United Kingdom
+266,44,2018-08-22,Porthaninkatu 9,Helsinki,,Finland,00530,5.94,2018,8,Finland
+267,9,2018-08-22,Sønder Boulevard 51,Copenhagen,,Denmark,1720,1.98,2018,8,Denmark
+268,16,2018-08-23,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,10.89,2018,8,USA
+269,43,2018-08-26,"68, Rue Jouvence",Dijon,,France,21000,0.99,2018,8,France
+270,1,2018-08-27,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,10.89,2018,8,Brazil
+271,47,2018-08-30,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,10.89,2018,8,Italy
+272,4,2018-08-30,Ullevålsveien 14,Oslo,,Norway,0171,8.91,2018,8,Norway
+273,37,2018-09-02,Berger Straße 10,Frankfurt,,Germany,60316,16.83,2018,9,Germany
+274,26,2018-09-04,2211 W Berry Street,Fort Worth,TX,USA,76110,4.95,2018,9,USA
+275,6,2018-09-06,Rilská 3174/6,Prague,,Czech Republic,14300,7.92,2018,9,Czech Republic
+276,22,2018-09-07,120 S Orange Ave,Orlando,FL,USA,32801,18.81,2018,9,USA
+277,53,2018-09-10,113 Lupus St,London,,United Kingdom,SW1V 3EN,4.95,2018,9,United Kingdom
+278,22,2018-09-23,120 S Orange Ave,Orlando,FL,USA,32801,2.97,2018,9,USA
+279,41,2018-10-01,"11, Place Bellecour",Lyon,,France,69002,4.95,2018,10,France
+280,6,2018-10-02,Rilská 3174/6,Prague,,Czech Republic,14300,10.89,2018,10,Czech Republic
+281,50,2018-10-06,C/ San Bernardo 85,Madrid,,Spain,28015,13.86,2018,10,Spain
+282,20,2018-10-11,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,16.83,2018,10,USA
+283,48,2018-10-13,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,8.91,2018,10,Netherlands
+284,49,2018-10-16,Ordynacka 10,Warsaw,,Poland,00-358,10.89,2018,10,Poland
+285,58,2018-10-25,"12,Community Centre",Delhi,,India,110017,9.9,2018,10,India
+286,27,2018-10-25,1033 N Park Ave,Tucson,AZ,USA,85719,1.98,2018,10,USA
+287,23,2018-11-04,69 Salem Street,Boston,MA,USA,2113,1.98,2018,11,USA
+288,17,2018-11-04,1 Microsoft Way,Redmond,WA,USA,98052-8300,10.89,2018,11,USA
+289,16,2018-11-06,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,6.93,2018,11,USA
+290,17,2018-11-18,1 Microsoft Way,Redmond,WA,USA,98052-8300,4.95,2018,11,USA
+291,35,2018-11-19,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,2.97,2018,11,Portugal
+292,4,2018-11-21,Ullevålsveien 14,Oslo,,Norway,0171,9.9,2018,11,Norway
+293,14,2018-11-29,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,4.95,2018,11,Canada
+294,58,2018-12-02,"12,Community Centre",Delhi,,India,110017,10.89,2018,12,India
+295,33,2018-12-03,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,0.99,2018,12,Canada
+296,1,2018-12-10,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,12.87,2018,12,Brazil
+297,22,2018-12-11,120 S Orange Ave,Orlando,FL,USA,32801,2.97,2018,12,USA
+298,12,2018-12-13,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,8.91,2018,12,Brazil
+299,30,2018-12-14,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,5.94,2018,12,Canada
+300,25,2018-12-15,319 N. Frances Street,Madison,WI,USA,53703,11.88,2018,12,USA
+301,34,2018-12-15,Rua da Assunção 53,Lisbon,,Portugal,,7.92,2018,12,Portugal
+302,40,2018-12-18,"8, Rue Hanovre",Paris,,France,75002,3.96,2018,12,France
+303,28,2018-12-21,302 S 700 E,Salt Lake City,UT,USA,84102,9.9,2018,12,USA
+304,56,2018-12-23,307 Macacha Güemes,Buenos Aires,,Argentina,1106,6.93,2018,12,Argentina
+305,40,2018-12-26,"8, Rue Hanovre",Paris,,France,75002,14.85,2018,12,France
+306,8,2019-01-01,Grétrystraat 63,Brussels,,Belgium,1000,10.89,2019,1,Belgium
+307,26,2019-01-05,2211 W Berry Street,Fort Worth,TX,USA,76110,9.9,2019,1,USA
+308,37,2019-01-06,Berger Straße 10,Frankfurt,,Germany,60316,10.89,2019,1,Germany
+309,36,2019-01-14,Tauentzienstraße 8,Berlin,,Germany,10789,8.91,2019,1,Germany
+310,22,2019-01-16,120 S Orange Ave,Orlando,FL,USA,32801,8.91,2019,1,USA
+311,8,2019-01-18,Grétrystraat 63,Brussels,,Belgium,1000,5.94,2019,1,Belgium
+312,42,2019-01-21,"9, Place Louis Barthou",Bordeaux,,France,33000,9.9,2019,1,France
+313,30,2019-01-24,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,4.95,2019,1,Canada
+314,43,2019-01-29,"68, Rue Jouvence",Dijon,,France,21000,9.9,2019,1,France
+315,10,2019-01-30,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,4.95,2019,1,Brazil
+316,11,2019-02-03,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,1.98,2019,2,Brazil
+317,40,2019-02-14,"8, Rue Hanovre",Paris,,France,75002,11.88,2019,2,France
+318,43,2019-02-19,"68, Rue Jouvence",Dijon,,France,21000,7.92,2019,2,France
+319,50,2019-02-20,C/ San Bernardo 85,Madrid,,Spain,28015,9.9,2019,2,Spain
+320,58,2019-02-22,"12,Community Centre",Delhi,,India,110017,16.83,2019,2,India
+321,14,2019-02-23,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,0.99,2019,2,Canada
+322,21,2019-02-24,801 W 4th Street,Reno,NV,USA,89503,9.9,2019,2,USA
+323,23,2019-03-03,69 Salem Street,Boston,MA,USA,2113,7.92,2019,3,USA
+324,57,2019-03-03,"Calle Lira, 198",Santiago,,Chile,,4.95,2019,3,Chile
+325,33,2019-03-04,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,9.9,2019,3,Canada
+326,52,2019-03-04,202 Hoxton Street,London,,United Kingdom,N1 5LH,8.91,2019,3,United Kingdom
+327,49,2019-03-05,Ordynacka 10,Warsaw,,Poland,00-358,8.91,2019,3,Poland
+328,10,2019-03-08,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,3.96,2019,3,Brazil
+329,9,2019-03-09,Sønder Boulevard 51,Copenhagen,,Denmark,1720,0.99,2019,3,Denmark
+330,22,2019-03-13,120 S Orange Ave,Orlando,FL,USA,32801,12.87,2019,3,USA
+331,25,2019-03-15,319 N. Frances Street,Madison,WI,USA,53703,5.94,2019,3,USA
+332,29,2019-03-15,796 Dundas Street West,Toronto,ON,Canada,M6J 1V1,9.9,2019,3,Canada
+333,12,2019-03-21,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,5.94,2019,3,Brazil
+334,53,2019-03-21,113 Lupus St,London,,United Kingdom,SW1V 3EN,14.85,2019,3,United Kingdom
+335,57,2019-03-23,"Calle Lira, 198",Santiago,,Chile,,14.85,2019,3,Chile
+336,6,2019-03-31,Rilská 3174/6,Prague,,Czech Republic,14300,15.84,2019,3,Czech Republic
+337,7,2019-04-03,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,9.9,2019,4,Austria
+338,58,2019-04-03,"12,Community Centre",Delhi,,India,110017,4.95,2019,4,India
+339,36,2019-04-07,Tauentzienstraße 8,Berlin,,Germany,10789,7.92,2019,4,Germany
+340,48,2019-04-08,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,2.97,2019,4,Netherlands
+341,5,2019-04-09,Klanova 9/506,Prague,,Czech Republic,14700,11.88,2019,4,Czech Republic
+342,3,2019-04-13,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,2.97,2019,4,Canada
+343,2,2019-04-13,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,5.94,2019,4,Germany
+344,3,2019-04-15,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,16.83,2019,4,Canada
+345,50,2019-04-16,C/ San Bernardo 85,Madrid,,Spain,28015,9.9,2019,4,Spain
+346,40,2019-04-17,"8, Rue Hanovre",Paris,,France,75002,5.94,2019,4,France
+347,44,2019-04-17,Porthaninkatu 9,Helsinki,,Finland,00530,3.96,2019,4,Finland
+348,35,2019-04-18,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,8.91,2019,4,Portugal
+349,37,2019-04-21,Berger Straße 10,Frankfurt,,Germany,60316,0.99,2019,4,Germany
+350,44,2019-04-21,Porthaninkatu 9,Helsinki,,Finland,00530,2.97,2019,4,Finland
+351,57,2019-04-23,"Calle Lira, 198",Santiago,,Chile,,9.9,2019,4,Chile
+352,10,2019-04-23,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,0.99,2019,4,Brazil
+353,28,2019-04-28,302 S 700 E,Salt Lake City,UT,USA,84102,9.9,2019,4,USA
+354,9,2019-05-02,Sønder Boulevard 51,Copenhagen,,Denmark,1720,4.95,2019,5,Denmark
+355,43,2019-05-04,"68, Rue Jouvence",Dijon,,France,21000,6.93,2019,5,France
+356,55,2019-05-04,421 Bourke Street,Sidney,NSW,Australia,2010,6.93,2019,5,Australia
+357,13,2019-05-08,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,2.97,2019,5,Brazil
+358,19,2019-05-12,1 Infinite Loop,Cupertino,CA,USA,95014,6.93,2019,5,USA
+359,43,2019-05-12,"68, Rue Jouvence",Dijon,,France,21000,8.91,2019,5,France
+360,45,2019-05-15,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,3.96,2019,5,Hungary
+361,5,2019-05-18,Klanova 9/506,Prague,,Czech Republic,14700,1.98,2019,5,Czech Republic
+362,29,2019-05-24,796 Dundas Street West,Toronto,ON,Canada,M6J 1V1,19.8,2019,5,Canada
+363,38,2019-05-24,Barbarossastraße 19,Berlin,,Germany,10779,2.97,2019,5,Germany
+364,26,2019-05-26,2211 W Berry Street,Fort Worth,TX,USA,76110,5.94,2019,5,USA
+365,28,2019-05-27,302 S 700 E,Salt Lake City,UT,USA,84102,3.96,2019,5,USA
+366,26,2019-05-27,2211 W Berry Street,Fort Worth,TX,USA,76110,8.91,2019,5,USA
+367,40,2019-05-29,"8, Rue Hanovre",Paris,,France,75002,7.92,2019,5,France
+368,35,2019-05-30,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,1.98,2019,5,Portugal
+369,50,2019-05-31,C/ San Bernardo 85,Madrid,,Spain,28015,9.9,2019,5,Spain
+370,14,2019-06-01,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,8.91,2019,6,Canada
+371,14,2019-06-01,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,0.99,2019,6,Canada
+372,18,2019-06-01,627 Broadway,New York,NY,USA,10012-2612,13.86,2019,6,USA
+373,39,2019-06-01,"4, Rue Milton",Paris,,France,75009,3.96,2019,6,France
+374,43,2019-06-03,"68, Rue Jouvence",Dijon,,France,21000,5.94,2019,6,France
+375,35,2019-06-05,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,8.91,2019,6,Portugal
+376,5,2019-06-06,Klanova 9/506,Prague,,Czech Republic,14700,3.96,2019,6,Czech Republic
+377,28,2019-06-09,302 S 700 E,Salt Lake City,UT,USA,84102,2.97,2019,6,USA
+378,48,2019-06-13,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,3.96,2019,6,Netherlands
+379,54,2019-06-13,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,11.88,2019,6,United Kingdom
+380,56,2019-06-14,307 Macacha Güemes,Buenos Aires,,Argentina,1106,9.9,2019,6,Argentina
+381,56,2019-06-21,307 Macacha Güemes,Buenos Aires,,Argentina,1106,12.87,2019,6,Argentina
+382,48,2019-06-22,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,3.96,2019,6,Netherlands
+383,23,2019-07-03,69 Salem Street,Boston,MA,USA,2113,9.9,2019,7,USA
+384,50,2019-07-10,C/ San Bernardo 85,Madrid,,Spain,28015,10.89,2019,7,Spain
+385,42,2019-07-11,"9, Place Louis Barthou",Bordeaux,,France,33000,6.93,2019,7,France
+386,26,2019-07-12,2211 W Berry Street,Fort Worth,TX,USA,76110,4.95,2019,7,USA
+387,6,2019-07-15,Rilská 3174/6,Prague,,Czech Republic,14300,5.94,2019,7,Czech Republic
+388,5,2019-07-16,Klanova 9/506,Prague,,Czech Republic,14700,9.9,2019,7,Czech Republic
+389,16,2019-07-18,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,16.83,2019,7,USA
+390,34,2019-07-19,Rua da Assunção 53,Lisbon,,Portugal,,2.97,2019,7,Portugal
+391,30,2019-07-20,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,3.96,2019,7,Canada
+392,11,2019-07-24,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,7.92,2019,7,Brazil
+393,17,2019-07-25,1 Microsoft Way,Redmond,WA,USA,98052-8300,10.89,2019,7,USA
+394,31,2019-07-27,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,7.92,2019,7,Canada
+395,24,2019-07-28,162 E Superior Street,Chicago,IL,USA,60611,9.9,2019,7,USA
+396,42,2019-07-29,"9, Place Louis Barthou",Bordeaux,,France,33000,8.91,2019,7,France
+397,36,2019-07-31,Tauentzienstraße 8,Berlin,,Germany,10789,6.93,2019,7,Germany
+398,51,2019-08-03,Celsiusg. 9,Stockholm,,Sweden,11230,16.83,2019,8,Sweden
+399,51,2019-08-03,Celsiusg. 9,Stockholm,,Sweden,11230,11.88,2019,8,Sweden
+400,36,2019-08-06,Tauentzienstraße 8,Berlin,,Germany,10789,3.96,2019,8,Germany
+401,46,2019-08-06,3 Chatham Street,Dublin,Dublin,Ireland,,9.9,2019,8,Ireland
+402,54,2019-08-09,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,8.91,2019,8,United Kingdom
+403,54,2019-08-10,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,8.91,2019,8,United Kingdom
+404,31,2019-08-13,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,13.86,2019,8,Canada
+405,6,2019-08-14,Rilská 3174/6,Prague,,Czech Republic,14300,7.92,2019,8,Czech Republic
+406,10,2019-08-15,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,1.98,2019,8,Brazil
+407,57,2019-08-19,"Calle Lira, 198",Santiago,,Chile,,9.9,2019,8,Chile
+408,34,2019-08-20,Rua da Assunção 53,Lisbon,,Portugal,,5.94,2019,8,Portugal
+409,48,2019-08-24,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,10.89,2019,8,Netherlands
+410,7,2019-08-27,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,3.96,2019,8,Austria
+411,9,2019-08-27,Sønder Boulevard 51,Copenhagen,,Denmark,1720,1.98,2019,8,Denmark
+412,12,2019-08-28,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,7.92,2019,8,Brazil
+413,47,2019-08-28,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,14.85,2019,8,Italy
+414,54,2019-08-30,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,9.9,2019,8,United Kingdom
+415,54,2019-08-31,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,8.91,2019,8,United Kingdom
+416,5,2019-08-31,Klanova 9/506,Prague,,Czech Republic,14700,0.99,2019,8,Czech Republic
+417,24,2019-09-01,162 E Superior Street,Chicago,IL,USA,60611,9.9,2019,9,USA
+418,50,2019-09-01,C/ San Bernardo 85,Madrid,,Spain,28015,0.99,2019,9,Spain
+419,3,2019-09-02,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,9.9,2019,9,Canada
+420,20,2019-09-05,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,9.9,2019,9,USA
+421,48,2019-09-05,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,7.92,2019,9,Netherlands
+422,53,2019-09-07,113 Lupus St,London,,United Kingdom,SW1V 3EN,6.93,2019,9,United Kingdom
+423,21,2019-09-07,801 W 4th Street,Reno,NV,USA,89503,10.89,2019,9,USA
+424,35,2019-09-09,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,1.98,2019,9,Portugal
+425,14,2019-09-13,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,0.99,2019,9,Canada
+426,37,2019-09-14,Berger Straße 10,Frankfurt,,Germany,60316,4.95,2019,9,Germany
+427,55,2019-09-14,421 Bourke Street,Sidney,NSW,Australia,2010,14.85,2019,9,Australia
+428,43,2019-09-17,"68, Rue Jouvence",Dijon,,France,21000,3.96,2019,9,France
+429,5,2019-09-17,Klanova 9/506,Prague,,Czech Republic,14700,10.89,2019,9,Czech Republic
+430,55,2019-09-20,421 Bourke Street,Sidney,NSW,Australia,2010,1.98,2019,9,Australia
+431,8,2019-09-21,Grétrystraat 63,Brussels,,Belgium,1000,9.9,2019,9,Belgium
+432,32,2019-09-23,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,1.98,2019,9,Canada
+433,33,2019-09-24,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,2.97,2019,9,Canada
+434,26,2019-09-27,2211 W Berry Street,Fort Worth,TX,USA,76110,9.9,2019,9,USA
+435,38,2019-09-28,Barbarossastraße 19,Berlin,,Germany,10779,5.94,2019,9,Germany
+436,17,2019-10-02,1 Microsoft Way,Redmond,WA,USA,98052-8300,5.94,2019,10,USA
+437,54,2019-10-02,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,9.9,2019,10,United Kingdom
+438,23,2019-10-04,69 Salem Street,Boston,MA,USA,2113,10.89,2019,10,USA
+439,11,2019-10-08,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,6.93,2019,10,Brazil
+440,45,2019-10-08,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,2.97,2019,10,Hungary
+441,44,2019-10-26,Porthaninkatu 9,Helsinki,,Finland,00530,6.93,2019,10,Finland
+442,1,2019-11-05,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,3.96,2019,11,Brazil
+443,20,2019-11-07,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,7.92,2019,11,USA
+444,52,2019-11-08,202 Hoxton Street,London,,United Kingdom,N1 5LH,8.91,2019,11,United Kingdom
+445,40,2019-11-11,"8, Rue Hanovre",Paris,,France,75002,3.96,2019,11,France
+446,49,2019-11-19,Ordynacka 10,Warsaw,,Poland,00-358,8.91,2019,11,Poland
+447,12,2019-11-23,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,10.89,2019,11,Brazil
+448,18,2019-11-27,627 Broadway,New York,NY,USA,10012-2612,9.9,2019,11,USA
+449,34,2019-11-27,Rua da Assunção 53,Lisbon,,Portugal,,16.83,2019,11,Portugal
+450,55,2019-12-04,421 Bourke Street,Sidney,NSW,Australia,2010,6.93,2019,12,Australia
+451,46,2019-12-13,3 Chatham Street,Dublin,Dublin,Ireland,,0.99,2019,12,Ireland
+452,47,2019-12-18,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,7.92,2019,12,Italy
+453,31,2019-12-19,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,4.95,2019,12,Canada
+454,46,2019-12-21,3 Chatham Street,Dublin,Dublin,Ireland,,14.85,2019,12,Ireland
+455,28,2019-12-24,302 S 700 E,Salt Lake City,UT,USA,84102,4.95,2019,12,USA
+456,13,2019-12-24,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,9.9,2019,12,Brazil
+457,37,2019-12-25,Berger Straße 10,Frankfurt,,Germany,60316,14.85,2019,12,Germany
+458,42,2019-12-26,"9, Place Louis Barthou",Bordeaux,,France,33000,0.99,2019,12,France
+459,50,2019-12-26,C/ San Bernardo 85,Madrid,,Spain,28015,1.98,2019,12,Spain
+460,20,2019-12-28,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,10.89,2019,12,USA
+461,11,2019-12-29,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,7.92,2019,12,Brazil
+462,7,2019-12-29,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,8.91,2019,12,Austria
+463,34,2019-12-30,Rua da Assunção 53,Lisbon,,Portugal,,11.88,2019,12,Portugal
+464,1,2019-12-31,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,3.96,2019,12,Brazil
+465,21,2020-01-12,801 W 4th Street,Reno,NV,USA,89503,6.93,2020,1,USA
+466,30,2020-01-19,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,3.96,2020,1,Canada
+467,5,2020-01-20,Klanova 9/506,Prague,,Czech Republic,14700,9.9,2020,1,Czech Republic
+468,25,2020-01-22,319 N. Frances Street,Madison,WI,USA,53703,15.84,2020,1,USA
+469,14,2020-01-28,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,0.99,2020,1,Canada
+470,9,2020-01-29,Sønder Boulevard 51,Copenhagen,,Denmark,1720,1.98,2020,1,Denmark
+471,35,2020-01-30,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,0.99,2020,1,Portugal
+472,7,2020-01-31,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,2.97,2020,1,Austria
+473,58,2020-02-02,"12,Community Centre",Delhi,,India,110017,3.96,2020,2,India
+474,4,2020-02-04,Ullevålsveien 14,Oslo,,Norway,0171,6.93,2020,2,Norway
+475,11,2020-02-06,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,7.92,2020,2,Brazil
+476,6,2020-02-11,Rilská 3174/6,Prague,,Czech Republic,14300,10.89,2020,2,Czech Republic
+477,5,2020-02-15,Klanova 9/506,Prague,,Czech Republic,14700,6.93,2020,2,Czech Republic
+478,28,2020-02-21,302 S 700 E,Salt Lake City,UT,USA,84102,16.83,2020,2,USA
+479,46,2020-02-21,3 Chatham Street,Dublin,Dublin,Ireland,,16.83,2020,2,Ireland
+480,44,2020-02-22,Porthaninkatu 9,Helsinki,,Finland,00530,9.9,2020,2,Finland
+481,43,2020-02-25,"68, Rue Jouvence",Dijon,,France,21000,3.96,2020,2,France
+482,10,2020-02-26,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,7.92,2020,2,Brazil
+483,15,2020-02-29,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,4.95,2020,2,Canada
+484,47,2020-03-02,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,2.97,2020,3,Italy
+485,37,2020-03-05,Berger Straße 10,Frankfurt,,Germany,60316,9.9,2020,3,Germany
+486,18,2020-03-05,627 Broadway,New York,NY,USA,10012-2612,8.91,2020,3,USA
+487,27,2020-03-11,1033 N Park Ave,Tucson,AZ,USA,85719,9.9,2020,3,USA
+488,7,2020-03-13,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,13.86,2020,3,Austria
+489,43,2020-03-14,"68, Rue Jouvence",Dijon,,France,21000,2.97,2020,3,France
+490,19,2020-03-14,1 Infinite Loop,Cupertino,CA,USA,95014,8.91,2020,3,USA
+491,51,2020-03-24,Celsiusg. 9,Stockholm,,Sweden,11230,1.98,2020,3,Sweden
+492,54,2020-03-25,110 Raeburn Pl,Edinburgh ,,United Kingdom,EH4 1HH,4.95,2020,3,United Kingdom
+493,41,2020-03-26,"11, Place Bellecour",Lyon,,France,69002,3.96,2020,3,France
+494,26,2020-03-31,2211 W Berry Street,Fort Worth,TX,USA,76110,9.9,2020,3,USA
+495,10,2020-04-01,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,0.99,2020,4,Brazil
+496,21,2020-04-01,801 W 4th Street,Reno,NV,USA,89503,7.92,2020,4,USA
+497,34,2020-04-01,Rua da Assunção 53,Lisbon,,Portugal,,6.93,2020,4,Portugal
+498,13,2020-04-02,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,3.96,2020,4,Brazil
+499,17,2020-04-03,1 Microsoft Way,Redmond,WA,USA,98052-8300,9.9,2020,4,USA
+500,36,2020-04-07,Tauentzienstraße 8,Berlin,,Germany,10789,8.91,2020,4,Germany
+501,11,2020-04-09,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,12.87,2020,4,Brazil
+502,53,2020-04-10,113 Lupus St,London,,United Kingdom,SW1V 3EN,3.96,2020,4,United Kingdom
+503,39,2020-04-11,"4, Rue Milton",Paris,,France,75009,9.9,2020,4,France
+504,6,2020-04-12,Rilská 3174/6,Prague,,Czech Republic,14300,10.89,2020,4,Czech Republic
+505,19,2020-04-14,1 Infinite Loop,Cupertino,CA,USA,95014,0.99,2020,4,USA
+506,58,2020-04-14,"12,Community Centre",Delhi,,India,110017,15.84,2020,4,India
+507,2,2020-04-20,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,0.99,2020,4,Germany
+508,38,2020-04-22,Barbarossastraße 19,Berlin,,Germany,10779,8.91,2020,4,Germany
+509,48,2020-04-27,Lijnbaansgracht 120bg,Amsterdam,VV,Netherlands,1016,6.93,2020,4,Netherlands
+510,25,2020-04-28,319 N. Frances Street,Madison,WI,USA,53703,9.9,2020,4,USA
+511,24,2020-05-01,162 E Superior Street,Chicago,IL,USA,60611,6.93,2020,5,USA
+512,43,2020-05-02,"68, Rue Jouvence",Dijon,,France,21000,8.91,2020,5,France
+513,41,2020-05-03,"11, Place Bellecour",Lyon,,France,69002,10.89,2020,5,France
+514,25,2020-05-14,319 N. Frances Street,Madison,WI,USA,53703,2.97,2020,5,USA
+515,23,2020-05-15,69 Salem Street,Boston,MA,USA,2113,2.97,2020,5,USA
+516,23,2020-05-16,69 Salem Street,Boston,MA,USA,2113,1.98,2020,5,USA
+517,3,2020-05-16,1498 rue Bélanger,Montréal,QC,Canada,H2G 1A7,8.91,2020,5,Canada
+518,22,2020-05-22,120 S Orange Ave,Orlando,FL,USA,32801,1.98,2020,5,USA
+519,32,2020-05-22,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,6.93,2020,5,Canada
+520,5,2020-05-26,Klanova 9/506,Prague,,Czech Republic,14700,9.9,2020,5,Czech Republic
+521,13,2020-05-27,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,3.96,2020,5,Brazil
+522,22,2020-05-27,120 S Orange Ave,Orlando,FL,USA,32801,7.92,2020,5,USA
+523,50,2020-05-29,C/ San Bernardo 85,Madrid,,Spain,28015,7.92,2020,5,Spain
+524,41,2020-06-01,"11, Place Bellecour",Lyon,,France,69002,4.95,2020,6,France
+525,30,2020-06-02,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,9.9,2020,6,Canada
+526,5,2020-06-08,Klanova 9/506,Prague,,Czech Republic,14700,19.8,2020,6,Czech Republic
+527,57,2020-06-09,"Calle Lira, 198",Santiago,,Chile,,10.89,2020,6,Chile
+528,50,2020-06-10,C/ San Bernardo 85,Madrid,,Spain,28015,15.84,2020,6,Spain
+529,24,2020-06-12,162 E Superior Street,Chicago,IL,USA,60611,13.86,2020,6,USA
+530,14,2020-06-22,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,0.99,2020,6,Canada
+531,44,2020-06-22,Porthaninkatu 9,Helsinki,,Finland,00530,11.88,2020,6,Finland
+532,13,2020-06-23,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,13.86,2020,6,Brazil
+533,11,2020-06-24,"Av. Paulista, 2022",São Paulo,SP,Brazil,01310-200,12.87,2020,6,Brazil
+534,10,2020-06-25,"Rua Dr. Falcão Filho, 155",São Paulo,SP,Brazil,01007-010,5.94,2020,6,Brazil
+535,56,2020-07-05,307 Macacha Güemes,Buenos Aires,,Argentina,1106,0.99,2020,7,Argentina
+536,1,2020-07-06,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,5.94,2020,7,Brazil
+537,12,2020-07-07,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,7.92,2020,7,Brazil
+538,31,2020-07-10,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,8.91,2020,7,Canada
+539,46,2020-07-12,3 Chatham Street,Dublin,Dublin,Ireland,,0.99,2020,7,Ireland
+540,37,2020-07-12,Berger Straße 10,Frankfurt,,Germany,60316,10.89,2020,7,Germany
+541,58,2020-07-15,"12,Community Centre",Delhi,,India,110017,2.97,2020,7,India
+542,34,2020-07-18,Rua da Assunção 53,Lisbon,,Portugal,,10.89,2020,7,Portugal
+543,17,2020-07-23,1 Microsoft Way,Redmond,WA,USA,98052-8300,2.97,2020,7,USA
+544,1,2020-07-24,"Av. Brigadeiro Faria Lima, 2170",São José dos Campos,SP,Brazil,12227-000,8.91,2020,7,Brazil
+545,33,2020-07-26,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,7.92,2020,7,Canada
+546,32,2020-07-30,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,6.93,2020,7,Canada
+547,41,2020-08-01,"11, Place Bellecour",Lyon,,France,69002,9.9,2020,8,France
+548,30,2020-08-02,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,10.89,2020,8,Canada
+549,2,2020-08-10,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,10.89,2020,8,Germany
+550,42,2020-08-12,"9, Place Louis Barthou",Bordeaux,,France,33000,9.9,2020,8,France
+551,16,2020-08-18,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,10.89,2020,8,USA
+552,30,2020-08-19,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,5.94,2020,8,Canada
+553,7,2020-08-26,"Rotenturmstraße 4, 1010 Innere Stadt",Vienne,,Austria,1010,4.95,2020,8,Austria
+554,30,2020-08-27,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,8.91,2020,8,Canada
+555,55,2020-09-04,421 Bourke Street,Sidney,NSW,Australia,2010,1.98,2020,9,Australia
+556,21,2020-09-04,801 W 4th Street,Reno,NV,USA,89503,10.89,2020,9,USA
+557,2,2020-09-08,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,9.9,2020,9,Germany
+558,17,2020-09-11,1 Microsoft Way,Redmond,WA,USA,98052-8300,10.89,2020,9,USA
+559,32,2020-09-11,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,5.94,2020,9,Canada
+560,5,2020-09-11,Klanova 9/506,Prague,,Czech Republic,14700,8.91,2020,9,Czech Republic
+561,23,2020-09-12,69 Salem Street,Boston,MA,USA,2113,6.93,2020,9,USA
+562,27,2020-09-17,1033 N Park Ave,Tucson,AZ,USA,85719,8.91,2020,9,USA
+563,5,2020-09-19,Klanova 9/506,Prague,,Czech Republic,14700,1.98,2020,9,Czech Republic
+564,15,2020-09-20,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,5.94,2020,9,Canada
+565,53,2020-09-23,113 Lupus St,London,,United Kingdom,SW1V 3EN,9.9,2020,9,United Kingdom
+566,37,2020-09-27,Berger Straße 10,Frankfurt,,Germany,60316,4.95,2020,9,Germany
+567,15,2020-09-27,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,7.92,2020,9,Canada
+568,35,2020-10-01,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,6.93,2020,10,Portugal
+569,47,2020-10-06,"Via Degli Scipioni, 43",Rome,RM,Italy,00192,0.99,2020,10,Italy
+570,52,2020-10-07,202 Hoxton Street,London,,United Kingdom,N1 5LH,2.97,2020,10,United Kingdom
+571,51,2020-10-09,Celsiusg. 9,Stockholm,,Sweden,11230,2.97,2020,10,Sweden
+572,34,2020-10-13,Rua da Assunção 53,Lisbon,,Portugal,,4.95,2020,10,Portugal
+573,27,2020-10-16,1033 N Park Ave,Tucson,AZ,USA,85719,10.89,2020,10,USA
+574,49,2020-10-17,Ordynacka 10,Warsaw,,Poland,00-358,10.89,2020,10,Poland
+575,15,2020-10-19,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,3.96,2020,10,Canada
+576,45,2020-10-19,Erzsébet krt. 58.,Budapest,,Hungary,H-1073,5.94,2020,10,Hungary
+577,28,2020-10-20,302 S 700 E,Salt Lake City,UT,USA,84102,8.91,2020,10,USA
+578,25,2020-10-21,319 N. Frances Street,Madison,WI,USA,53703,11.88,2020,10,USA
+579,6,2020-10-23,Rilská 3174/6,Prague,,Czech Republic,14300,10.89,2020,10,Czech Republic
+580,24,2020-10-25,162 E Superior Street,Chicago,IL,USA,60611,9.9,2020,10,USA
+581,32,2020-10-26,696 Osborne Street,Winnipeg,MB,Canada,R3L 2B9,13.86,2020,10,Canada
+582,5,2020-10-30,Klanova 9/506,Prague,,Czech Republic,14700,17.82,2020,10,Czech Republic
+583,22,2020-10-30,120 S Orange Ave,Orlando,FL,USA,32801,10.89,2020,10,USA
+584,30,2020-10-31,230 Elgin Street,Ottawa,ON,Canada,K2P 1L7,0.99,2020,10,Canada
+585,40,2020-10-31,"8, Rue Hanovre",Paris,,France,75002,8.91,2020,10,France
+586,55,2020-11-01,421 Bourke Street,Sidney,NSW,Australia,2010,10.89,2020,11,Australia
+587,12,2020-11-07,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,1.98,2020,11,Brazil
+588,5,2020-11-12,Klanova 9/506,Prague,,Czech Republic,14700,0.99,2020,11,Czech Republic
+589,41,2020-11-12,"11, Place Bellecour",Lyon,,France,69002,10.89,2020,11,France
+590,51,2020-11-17,Celsiusg. 9,Stockholm,,Sweden,11230,8.91,2020,11,Sweden
+591,16,2020-11-20,1600 Amphitheatre Parkway,Mountain View,CA,USA,94043-1351,6.93,2020,11,USA
+592,2,2020-11-21,Theodor-Heuss-Straße 34,Stuttgart,,Germany,70174,7.92,2020,11,Germany
+593,12,2020-11-23,"Praça Pio X, 119",Rio de Janeiro,RJ,Brazil,20040-020,10.89,2020,11,Brazil
+594,31,2020-11-24,194A Chain Lake Drive,Halifax,NS,Canada,B3S 1C5,2.97,2020,11,Canada
+595,23,2020-11-27,69 Salem Street,Boston,MA,USA,2113,7.92,2020,11,USA
+596,42,2020-11-27,"9, Place Louis Barthou",Bordeaux,,France,33000,5.94,2020,11,France
+597,13,2020-11-28,Qe 7 Bloco G,Brasília,DF,Brazil,71020-677,6.93,2020,11,Brazil
+598,26,2020-12-04,2211 W Berry Street,Fort Worth,TX,USA,76110,4.95,2020,12,USA
+599,59,2020-12-06,"3,Raj Bhavan Road",Bangalore,,India,560001,7.92,2020,12,India
+600,29,2020-12-08,796 Dundas Street West,Toronto,ON,Canada,M6J 1V1,4.95,2020,12,Canada
+601,44,2020-12-08,Porthaninkatu 9,Helsinki,,Finland,00530,10.89,2020,12,Finland
+602,21,2020-12-09,801 W 4th Street,Reno,NV,USA,89503,6.93,2020,12,USA
+603,26,2020-12-10,2211 W Berry Street,Fort Worth,TX,USA,76110,4.95,2020,12,USA
+604,46,2020-12-12,3 Chatham Street,Dublin,Dublin,Ireland,,17.82,2020,12,Ireland
+605,35,2020-12-17,"Rua dos Campeões Europeus de Viena, 4350",Porto,,Portugal,,3.96,2020,12,Portugal
+606,15,2020-12-18,700 W Pender Street,Vancouver,BC,Canada,V6C 1G8,11.88,2020,12,Canada
+607,59,2020-12-19,"3,Raj Bhavan Road",Bangalore,,India,560001,4.95,2020,12,India
+608,49,2020-12-20,Ordynacka 10,Warsaw,,Poland,00-358,0.99,2020,12,Poland
+609,14,2020-12-20,8210 111 ST NW,Edmonton,AB,Canada,T6G 2C7,2.97,2020,12,Canada
+610,55,2020-12-21,421 Bourke Street,Sidney,NSW,Australia,2010,6.93,2020,12,Australia
+611,52,2020-12-27,202 Hoxton Street,London,,United Kingdom,N1 5LH,1.98,2020,12,United Kingdom
+612,33,2020-12-27,5112 48 Street,Yellowknife,NT,Canada,X1A 1N6,11.88,2020,12,Canada
+613,20,2020-12-29,541 Del Medio Avenue,Mountain View,CA,USA,94040-111,8.91,2020,12,USA
+614,53,2020-12-30,113 Lupus St,London,,United Kingdom,SW1V 3EN,12.87,2020,12,United Kingdom
